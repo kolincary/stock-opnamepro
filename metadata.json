@@ -1,0 +1,6 @@
+{
+    "name": "OpnameGudang: Template Stock Opname \u0026 Rekonsiliasi Ginee",
+    "description": "Aplikasi React untuk template cetak stock opname 3 hari, impor data Excel stok Ginee, perhitungan selisih fisik otomatis, cetak langsung, dan ekspor laporan PDF.",
+    "requestFramePermissions": [],
+    "majorCapabilities": []
+}
